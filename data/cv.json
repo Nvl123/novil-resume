@@ -24,9 +24,35 @@
         "href": "https://github.com/Nvl123"
       }
     ],
-    "summary": "Lulusan S1 Teknik Informatika Universitas Negeri Surabaya dengan pengalaman dalam pengembangan dan pembelajaran teknologi, khususnya di bidang Artificial Intelligence dan Machine Learning. Merupakan alumni Dicoding melalui program Coding Camp by DBS Foundation – Machine Learning Engineer dan saat ini berpengalaman sebagai Coding & Robotics Teacher dalam membimbing siswa melalui pembelajaran berbasis proyek. Memiliki pengalaman mengembangkan proyek berbasis Machine Learning, serta terbiasa menjelaskan konsep teknis, membimbing proses pengerjaan proyek, dan membantu menyelesaikan kendala teknis secara sistematis."
+    "summary": "Lulusan S1 Teknik Informatika Universitas Negeri Surabaya dengan IPK 3,89/4,00 dan minat penelitian pada bidang Deep Learning dan Computer Vision. Dua kali lolos PIMNAS ke-37 dan ke-38 melalui Program Kreativitas Mahasiswa bidang Karsa Cipta (PKM-KC). Alumni Bangkit Academy bidang Mobile Development dengan nilai akhir 90,56 serta Coding Camp by DBS Foundation bidang Machine Learning Engineer dengan nilai 92,50. Saat ini bekerja penuh waktu sebagai Coding & Robotics Teacher di Codero Education, dengan pengalaman dalam pendidikan teknologi dan pengembangan proyek berbasis pemrograman, AI, dan robotika. Berkomitmen melanjutkan studi S2 di bidang Computer Science/Artificial Intelligence, khususnya Computer Vision dan riset AI terapan, serta membangun karier di industri teknologi Taiwan."
   },
   "sections": [
+    {
+      "id": "education",
+      "title": "Pendidikan",
+      "type": "entries",
+      "items": [
+        {
+          "organization": "Universitas Negeri Surabaya",
+          "location": "Surabaya",
+          "period": "Aug 2022 - Jul 2026",
+          "role": "S1 Teknik Informatika (Bachelor of Informatics Engineering), 3.89/4.00"
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "title": "Publikasi",
+      "type": "entries",
+      "items": [
+        {
+          "organization": "Studi Ablasi Hyperparameter pada Model Image Captioning dengan Integrasi Fitur Deteksi Objek",
+          "period": "2026",
+          "role": "Journal of Informatics and Computer Science (JINACS), Vol. 8 No. 01 – Universitas Negeri Surabaya (Published)",
+          "url": "https://ejournal.unesa.ac.id/index.php/jinacs/article/view/81260"
+        }
+      ]
+    },
     {
       "id": "experience",
       "title": "Pengalaman Kerja",
@@ -35,14 +61,25 @@
         {
           "organization": "Codero Education",
           "location": "Surabaya",
-          "period": "Aug 2026 - Present",
-          "role": "Coding & Robotics Teacher",
+          "period": "Dec 2026 - Present",
+          "role": "Coding & Robotics Teacher (Full-Time)",
           "description": "Learning center yang berfokus pada coding, robotika, game development, dan AI untuk anak dan remaja usia 3–17 tahun melalui pendekatan Project-Based Learning, dengan 20 center dan 90+ sekolah mitra di Indonesia.",
           "highlights": [
-            "Mengajar **robotika dan pemrograman berbasis proyek** menggunakan UKIT, Jimu Robot, dan Arduino, mencakup perakitan mekanik, integrasi sensor, pemrograman, pengujian, dan troubleshooting.",
+            "Mengajar **robotika dan pemrograman berbasis proyek** secara penuh waktu menggunakan UKIT, Jimu Robot, dan Arduino, mencakup perakitan mekanik, integrasi sensor, pemrograman, pengujian, dan troubleshooting.",
             "Mengampu kelas **Scratch, GDevelop, dan Python** dengan materi yang disesuaikan berdasarkan jenjang usia, kemampuan, dan tingkat kompleksitas proyek siswa.",
             "Membimbing siswa mengembangkan proyek **Arduino end-to-end**, mulai dari perancangan rangkaian dan penulisan kode hingga pengujian serta troubleshooting perangkat keras dan perangkat lunak.",
             "Menyesuaikan alur pembelajaran berdasarkan kemampuan siswa serta mengevaluasi hasil proyek untuk mengidentifikasi kendala teknis dan perkembangan kemampuan **computational thinking dan problem solving**."
+          ]
+        },
+        {
+          "organization": "Codero Education",
+          "location": "Surabaya",
+          "period": "Aug 2026 - Nov 2026",
+          "role": "Coding & Robotics Teacher (Part-Time)",
+          "description": "",
+          "highlights": [
+            "Mengajar kelas coding (**Scratch, GDevelop, Python**) dan robotika (**UKIT, Jimu Robot, Arduino**) secara paruh waktu dengan pendekatan Project-Based Learning.",
+            "Membimbing siswa dalam penyelesaian proyek teknis serta mengevaluasi perkembangan belajar di setiap sesi hingga beralih status menjadi pengajar **Full-Time** per Desember 2026."
           ]
         },
         {
@@ -54,100 +91,110 @@
           "highlights": [
             "Mewakili perusahaan dalam membimbing siswa SMK Telkom Sidoarjo dalam praktikum monitoring jaringan dan virtualisasi menggunakan Proxmox, serta memberikan pelatihan teknis terkait konfigurasi dan pemantauan jaringan virtualisasi."
           ]
-        },
-        {
-          "organization": "Anugerah Digital Printing",
-          "location": "Sumenep",
-          "period": "Aug 2021 - Dec 2021",
-          "role": "Desainer Grafis",
-          "description": "Percetakan swasta yang melayani berbagai kebutuhan cetak, mulai dari desain grafis, pencetakan produk komersial, hingga bahan promosi untuk pelanggan individu dan bisnis.",
-          "highlights": [
-            "Membuat desain banner pernikahan yang sesuai dengan tema klien, dengan menggunakan Canva dan Adobe Photoshop. Menyediakan solusi kreatif untuk kebutuhan dekorasi acara pernikahan."
-          ]
         }
       ]
     },
     {
-      "id": "education",
-      "title": "Pendidikan",
+      "id": "projects",
+      "title": "Proyek Riset & Kompetisi",
       "type": "entries",
       "items": [
         {
-          "organization": "Universitas Negeri Surabaya",
-          "location": "Surabaya",
-          "period": "Aug 2022 - Jul 2026",
-          "role": "Bachelor of Informatika, 3.89/4.00",
-          "description": "",
+          "organization": "PKM-KC EyeSphere – PIMNAS ke-38",
+          "location": "Universitas Hasanuddin",
+          "period": "2025",
+          "role": "Mobile Developer (Android) & Backend Developer",
           "highlights": [
-            "Pemegang hak cipta atas karya Poster Carpalizer Smart Glove, Maskot Si Capa, dan Logo Carpalizer yang telah dipublikasikan secara resmi melalui Direktorat Jenderal Kekayaan Intelektual (DJKI).",
-            "Anggota Tim PKM-KC (Carpalizer) yang lolos ke ajang PIMNAS ke-37 di Universitas Airlangga, bertugas sebagai Android Developer dan Editor Media Sosial. Berkontribusi dalam pengembangan aplikasi berbasis Kotlin serta mengelola konten media sosial untuk mendukung publikasi tim.",
-            "Masuk dalam 10 besar nominasi finalis pada kompetisi Innovation Challenge of Excellence (I-Con) dengan tema \"The Next Port Technology\", melalui ide inovatif di bidang Digital Innovation dan Sistem Informasi untuk kemajuan dunia logistik.",
-            "Peserta Samsung Innovation Campus (SIC) batch 6.",
-            "Anggota Tim PKM-KC (EyeSphere) yang memperoleh pendanaan PKM-KC 2025 dan lolos ke Pekan Ilmiah Mahasiswa Nasional (PIMNAS) ke-38 di Universitas Hasanuddin. Bertanggung jawab sebagai Android Developer dan Backend Developer, dengan kontribusi dalam pengembangan aplikasi Android, perancangan serta implementasi layanan backend, dan integrasi komunikasi antara aplikasi dengan server.",
-            "Pemegang Hak Cipta atas Buku Manual Penggunaan Alat EyeSphere dan Buku Manual Penggunaan Aplikasi My EyeSphere yang telah tercatat dan dipublikasikan secara resmi oleh Direktorat Jenderal Kekayaan Intelektual (DJKI).",
-            "Alumni Bangkit Academy 2024 (Batch 2) – Mobile Development, lulus dengan rata-rata nilai akhir 90.56. Menguasai pengembangan aplikasi Android menggunakan Kotlin, Jetpack Compose, dan Firebase, serta menyelesaikan proyek Capstone kolaboratif.",
-            "Alumni Coding Camp Powered by DBS Foundation – Machine Learning Engineer, lulus dengan rata-rata nilai akhir 92.50 setelah menyelesaikan pelatihan intensif di bidang machine learning dan kecerdasan buatan."
+            "Memperoleh pendanaan **PKM-KC 2025** dan lolos ke **PIMNAS ke-38** di Universitas Hasanuddin.",
+            "Mengembangkan aplikasi mobile, merancang serta mengimplementasikan layanan backend dan basis data, serta mengintegrasikan komunikasi antara aplikasi, server, dan perangkat IoT.",
+            "**Tech Stack**: Flutter, Python (Flask), MariaDB, Docker, ESP32."
           ]
+        },
+        {
+          "organization": "PKM-KC Carpalizer – PIMNAS ke-37",
+          "location": "Universitas Airlangga",
+          "period": "2024",
+          "role": "Android Developer & Editor Media Sosial",
+          "highlights": [
+            "Lolos ke ajang Pekan Ilmiah Mahasiswa Nasional (**PIMNAS ke-37**) di Universitas Airlangga.",
+            "Mengembangkan aplikasi Android yang terintegrasi dengan perangkat smart glove serta mengelola konten media sosial untuk mendukung publikasi tim.",
+            "**Tech Stack**: Kotlin, Jetpack Compose, Arduino Mega, ESP32."
+          ]
+        },
+        {
+          "organization": "Innovation Challenge of Excellence (I-Con) – \"The Next Port Technology\"",
+          "role": "Top 10 Finalis",
+          "highlights": [
+            "Masuk dalam 10 besar nominasi finalis melalui gagasan inovatif di bidang Digital Innovation dan Sistem Informasi untuk kemajuan dunia logistik."
+          ]
+        },
+        {
+          "organization": "Samsung Innovation Campus (SIC) Batch 6",
+          "role": "Peserta"
+        }
+      ]
+    },
+    {
+      "id": "ip",
+      "title": "Hak Cipta (HKI)",
+      "type": "skills",
+      "items": [
+        {
+          "category": "HKI EyeSphere (DJKI)",
+          "detail": "Buku Manual Penggunaan Alat EyeSphere dan Buku Manual Penggunaan Aplikasi My EyeSphere yang tercatat dan dipublikasikan secara resmi oleh Direktorat Jenderal Kekayaan Intelektual (DJKI)."
+        },
+        {
+          "category": "HKI Carpalizer (DJKI)",
+          "detail": "Poster Carpalizer Smart Glove, Maskot Si Capa, dan Logo Carpalizer yang dipublikasikan secara resmi melalui Direktorat Jenderal Kekayaan Intelektual (DJKI)."
+        }
+      ]
+    },
+    {
+      "id": "certifications",
+      "title": "Pelatihan & Sertifikasi",
+      "type": "skills",
+      "items": [
+        {
+          "category": "Coding Camp Powered by DBS Foundation",
+          "year": "2025",
+          "detail": "Machine Learning Engineer — lulus dengan rata-rata nilai akhir 92.50 setelah menyelesaikan pelatihan intensif Machine Learning dan kecerdasan buatan."
+        },
+        {
+          "category": "Bangkit Academy Batch 2",
+          "year": "2024",
+          "detail": "Mobile Development — lulus dengan rata-rata nilai akhir 90.56; pengembangan aplikasi Android menggunakan Kotlin, Jetpack Compose, Firebase, serta proyek Capstone kolaboratif."
+        },
+        {
+          "category": "MySkill",
+          "year": "2024",
+          "detail": "Figma for UI/UX Design."
+        },
+        {
+          "category": "Rubrik Grafis",
+          "year": "2023",
+          "detail": "Mastering Adobe Photoshop."
         }
       ]
     },
     {
       "id": "organizations",
       "title": "Pengalaman Kepanitiaan",
-      "type": "entries",
+      "type": "skills",
       "items": [
         {
-          "organization": "PKKMB Tingkat Universitas",
-          "period": "Sep 2023",
-          "role": "Media dan Jaringan",
-          "highlights": [
-            "Menjadi admin live streaming serta mendesain layout kegiatan untuk mendukung kelancaran acara."
-          ]
+          "category": "International Competition the 4th GAYATAMA",
+          "year": "Oct–Dec 2024",
+          "detail": "Desainer Grafis & Admin Live Streaming (Zoom/YouTube, desain logo, maskot, poster, sertifikat, cover YouTube, dan buku panduan)."
         },
         {
-          "organization": "PKKMB Tingkat Fakultas Teknik",
-          "period": "Sep 2023",
-          "role": "Publikasi dan Dokumentasi",
-          "highlights": [
-            "Mendesain feed Instagram selama kegiatan untuk mendukung publikasi acara.",
-            "Mendokumentasikan kegiatan untuk keperluan arsip dan media sosial."
-          ]
+          "category": "Overseas Education & Learning Program Nanyang University",
+          "year": "Nov 2024",
+          "detail": "Publikasi & Dokumentasi (penanganan tampilan videotron dan desain sertifikat)."
         },
         {
-          "organization": "ASEAN University Games",
-          "location": "Surabaya",
-          "period": "Jun 2024",
-          "role": "Konsumsi",
-          "highlights": [
-            "Mendistribusikan konsumsi untuk seluruh panitia dan atlet selama kegiatan."
-          ]
-        },
-        {
-          "organization": "PKKMB Tingkat Fakultas",
-          "period": "Sep 2024",
-          "role": "Desainer Grafis",
-          "highlights": [
-            "Admin Live Streaming Zoom dan YouTube.",
-            "Bertanggung jawab dalam mendesain logo dan maskot kegiatan untuk mendukung acara."
-          ]
-        },
-        {
-          "organization": "Overseas Education & Learning Program Nanyang University",
-          "period": "Nov 2024",
-          "role": "Publikasi dan Dokumentasi",
-          "highlights": [
-            "Menangani tampilan video pada videotron selama acara.",
-            "Mendesain sertifikat untuk peserta dan panitia."
-          ]
-        },
-        {
-          "organization": "International Competition the 4th GAYATAMA",
-          "period": "Oct 2024 - Dec 2024",
-          "role": "Desainer Grafis",
-          "highlights": [
-            "Berperan sebagai admin live streaming Zoom dan YouTube.",
-            "Bertanggung jawab dalam menyediakan seluruh kebutuhan desain kegiatan, mulai dari logo, maskot, sertifikat, cover YouTube, poster, hingga cover buku panduan."
-          ]
+          "category": "PKKMB Universitas & Fakultas Teknik UNESA",
+          "year": "Sep 2023 & Sep 2024",
+          "detail": "Media & Jaringan, Publikasi & Dokumentasi, serta Desainer Grafis (admin live streaming, desain layout, logo, maskot, dan konten publikasi)."
         }
       ]
     },
@@ -157,19 +204,35 @@
       "type": "skills",
       "items": [
         {
-          "category": "Soft Skills",
-          "year": "2023",
-          "detail": "Mastering Adobe Photoshop - Rubrik Grafis"
+          "category": "Programming Languages",
+          "detail": "Kotlin, Python"
         },
         {
-          "category": "Hard Skills",
-          "year": "2024",
-          "detail": "Figma for UI/UX Design - MySkill"
+          "category": "AI & Machine Learning",
+          "detail": "Deep Learning"
         },
         {
-          "category": "Hard Skills",
-          "year": "2024",
-          "detail": "Junior Android Developer - Bangkit Academy"
+          "category": "Robotics & IoT",
+          "detail": "Arduino"
+        },
+        {
+          "category": "Tools & DevOps",
+          "detail": "Docker"
+        }
+      ]
+    },
+    {
+      "id": "languages",
+      "title": "Kemampuan Bahasa",
+      "type": "skills",
+      "items": [
+        {
+          "category": "Bahasa Indonesia",
+          "detail": "Native"
+        },
+        {
+          "category": "Bahasa Inggris",
+          "detail": "TOEFL ITP (Universitas Negeri Surabaya) – Skor 440"
         }
       ]
     }

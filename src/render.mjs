@@ -48,6 +48,9 @@ function renderEntries(items) {
       const descHtml = item.description
         ? `<p class="entry-description">${escapeHtml(item.description)}</p>`
         : '';
+      const urlHtml = item.url
+        ? `<div class="entry-link"><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.urlLabel || item.url)}</a></div>`
+        : '';
 
       const listHtml =
         highlights.length > 0
@@ -64,6 +67,7 @@ function renderEntries(items) {
           </div>
           ${roleHtml}
           ${descHtml}
+          ${urlHtml}
         </div>
         ${listHtml}
       </article>`;
@@ -75,7 +79,7 @@ function renderSkills(items) {
   const listItems = items
     .map((item) => {
       const yearPart = item.year ? ` (${escapeHtml(item.year)})` : '';
-      return `        <li><strong>${escapeHtml(item.category)}</strong>${yearPart}: ${escapeHtml(item.detail)}</li>`;
+      return `        <li><strong>${escapeHtml(item.category)}</strong>${yearPart}: ${formatInlineText(item.detail)}</li>`;
     })
     .join('\n');
 
