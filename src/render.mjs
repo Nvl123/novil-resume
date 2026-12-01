@@ -39,12 +39,26 @@ function renderEntries(items) {
       const highlights = Array.isArray(item.highlights) ? item.highlights : [];
       const isCompact = highlights.length <= 3;
       const compactClass = isCompact ? ' entry--compact' : '';
+      const hasOrg = Boolean(item.organization);
+      const subroleClass = hasOrg ? '' : ' entry--subrole';
 
-      const orgHtml = `<strong>${escapeHtml(item.organization)}</strong>${
-        item.location ? `<span class="entry-location"> - ${escapeHtml(item.location)}</span>` : ''
-      }`;
+      const orgHtml = hasOrg
+        ? `<strong>${escapeHtml(item.organization)}</strong>${
+            item.location ? `<span class="entry-location"> - ${escapeHtml(item.location)}</span>` : ''
+          }`
+        : '';
       const periodHtml = item.period ? `<div class="entry-period">${escapeHtml(item.period)}</div>` : '';
       const roleHtml = item.role ? `<div class="entry-role">${escapeHtml(item.role)}</div>` : '';
+      const headerHtml = hasOrg
+        ? `          <div class="entry-header">
+            <div class="entry-org">${orgHtml}</div>
+            ${periodHtml}
+          </div>
+          ${roleHtml}`
+        : `          <div class="entry-header">
+            <div class="entry-role entry-role--inline">${escapeHtml(item.role || '')}</div>
+            ${periodHtml}
+          </div>`;
       const descHtml = item.description
         ? `<p class="entry-description">${escapeHtml(item.description)}</p>`
         : '';
@@ -59,13 +73,9 @@ function renderEntries(items) {
               .join('\n')}\n        </ul>`
           : '';
 
-      return `      <article class="entry${compactClass}">
+      return `      <article class="entry${compactClass}${subroleClass}">
         <div class="entry-head">
-          <div class="entry-header">
-            <div class="entry-org">${orgHtml}</div>
-            ${periodHtml}
-          </div>
-          ${roleHtml}
+${headerHtml}
           ${descHtml}
           ${urlHtml}
         </div>

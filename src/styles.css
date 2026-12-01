@@ -115,6 +115,14 @@ body {
   line-height: 1.35;
 }
 
+.entry-role--inline {
+  margin-top: 0;
+}
+
+.entry--subrole {
+  margin-top: -2pt;
+}
+
 .entry-description {
   font-size: 9pt;
   color: #666666;
