@@ -101,36 +101,42 @@
       "items": [
         {
           "organization": "PKM-KC EyeSphere – PIMNAS ke-38",
-          "location": "Universitas Hasanuddin",
+          "location": "Universitas Negeri Surabaya",
           "period": "2025",
           "role": "Mobile Developer (Android) & Backend Developer",
           "highlights": [
-            "Memperoleh pendanaan **PKM-KC 2025** dan lolos ke **PIMNAS ke-38** di Universitas Hasanuddin.",
-            "Mengembangkan aplikasi mobile, merancang serta mengimplementasikan layanan backend dan basis data, serta mengintegrasikan komunikasi antara aplikasi, server, dan perangkat IoT.",
-            "**Tech Stack**: Flutter, Python (Flask), MariaDB, Docker, ESP32."
+            "Mengembangkan **EyeSphere**, sebuah sistem berbasis mobile dan IoT untuk membantu proses **skrining dan pemantauan kesehatan mata**, dengan mengintegrasikan aplikasi Android, perangkat IoT, serta layanan backend.",
+            "Bertanggung jawab dalam pengembangan aplikasi mobile, perancangan dan implementasi **backend serta basis data**, dan integrasi komunikasi antara aplikasi, server, dan perangkat IoT.",
+            "Memperoleh pendanaan **PKM-KC 2025** dan berhasil lolos sebagai finalis **PIMNAS ke-38** di Universitas Hasanuddin.",
+            "**Tech Stack:** Flutter, Python (Flask), MariaDB, Docker, ESP32."
           ]
         },
         {
           "organization": "PKM-KC Carpalizer – PIMNAS ke-37",
-          "location": "Universitas Airlangga",
+          "location": "Universitas Negeri Surabaya",
           "period": "2024",
           "role": "Android Developer & Editor Media Sosial",
           "highlights": [
-            "Lolos ke ajang Pekan Ilmiah Mahasiswa Nasional (**PIMNAS ke-37**) di Universitas Airlangga.",
-            "Mengembangkan aplikasi Android yang terintegrasi dengan perangkat smart glove serta mengelola konten media sosial untuk mendukung publikasi tim.",
-            "**Tech Stack**: Kotlin, Jetpack Compose, Arduino Mega, ESP32."
+            "Mengembangkan **Carpalizer**, sistem berbasis **smart glove dan aplikasi Android** untuk membantu proses **identifikasi dan pemantauan gerakan tangan** yang berkaitan dengan kondisi carpal tunnel syndrome.",
+            "Bertanggung jawab dalam pengembangan aplikasi Android dan integrasi aplikasi dengan perangkat smart glove berbasis mikrokontroler.",
+            "Berhasil lolos dan menjadi finalis **PIMNAS ke-37** di Universitas Airlangga.",
+            "**Tech Stack:** Kotlin, Jetpack Compose, Arduino Mega, ESP32."
           ]
         },
         {
           "organization": "Innovation Challenge of Excellence (I-Con) – \"The Next Port Technology\"",
           "role": "Top 10 Finalis",
           "highlights": [
-            "Masuk dalam 10 besar nominasi finalis melalui gagasan inovatif di bidang Digital Innovation dan Sistem Informasi untuk kemajuan dunia logistik."
+            "Mengembangkan gagasan inovasi **Digital Innovation dan Sistem Informasi** untuk meningkatkan efisiensi dan pemanfaatan teknologi dalam ekosistem logistik dan kepelabuhanan.",
+            "Berhasil masuk dalam **10 besar finalis** Innovation Challenge of Excellence."
           ]
         },
         {
           "organization": "Samsung Innovation Campus (SIC) Batch 6",
-          "role": "Peserta"
+          "role": "Peserta",
+          "highlights": [
+            "Mengikuti program pengembangan kompetensi teknologi yang mencakup **pemrograman, pengembangan solusi digital, dan inovasi berbasis teknologi**."
+          ]
         }
       ]
     },
